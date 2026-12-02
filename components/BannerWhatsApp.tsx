@@ -5,7 +5,7 @@ import Image from "next/image";
 import wa from "@/public/images/icons8-whatsapp-48.png";
 import { useCarrito } from "../context/CarritoContext";
 
-const NUMERO_WHATSAPP = "3417120309";
+const NUMERO_WHATSAPP = "3412566849";
 
 export default function BannerWhatsApp() {
   const { abierto } = useCarrito();
