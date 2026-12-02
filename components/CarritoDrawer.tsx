@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Minus, Plus, Send, ShoppingCart, Trash2, X } from "lucide-react";
 import { useCarrito } from "../context/CarritoContext";
 
-const NUMERO_WHATSAPP = "3417120309";
+const NUMERO_WHATSAPP = "3412566849";
 
 function formatearPesos(valor: number) {
   return new Intl.NumberFormat("es-AR", {
